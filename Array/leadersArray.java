@@ -19,3 +19,21 @@ class Solution {
         return ls;
     }
 }
+
+//optimal approach
+
+class Solution {
+    public List<Integer> leaders(int[] nums) {
+        int maxi=Integer.MIN_VALUE;
+        List<Integer>ans=new ArrayList<>();
+        for(int i=n-1;i>=0;i--){
+            if(nums[i]>maxi){
+                ans.add(nums[i]);
+
+            }
+            maxi=Math.max(nums[i],maxi);
+        }
+        Collections.reverse(ans);
+        return ans;
+    }
+}
